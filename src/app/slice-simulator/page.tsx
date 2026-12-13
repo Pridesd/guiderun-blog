@@ -15,7 +15,9 @@ export default async function SliceSimulatorPage({
 
   return (
     <SliceSimulator>
-      <SliceZone slices={slices} components={components} />
+      <div className="blog-post px-[1.5rem]" data-slice-zone="">
+        <SliceZone slices={slices} components={components} />
+      </div>
     </SliceSimulator>
   );
 }
